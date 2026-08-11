@@ -3,7 +3,7 @@ import { Badge } from '@/components/ui/badge'
 interface PageHeroProps {
   badge?: string
   title: string
-  subtitle: string
+  subtitle?: string
   children?: React.ReactNode
 }
 
@@ -15,7 +15,7 @@ export default function PageHero({ badge, title, subtitle, children }: PageHeroP
         <h1 className="text-4xl sm:text-5xl font-bold text-slate-900 tracking-tight max-w-3xl mx-auto leading-tight">
           {title}
         </h1>
-        <p className="mt-5 text-xl text-slate-500 max-w-2xl mx-auto leading-relaxed">{subtitle}</p>
+        {subtitle && <p className="mt-5 text-xl text-slate-500 max-w-2xl mx-auto leading-relaxed">{subtitle}</p>}
         {children && <div className="mt-8">{children}</div>}
       </div>
     </section>

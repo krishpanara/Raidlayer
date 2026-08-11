@@ -18,7 +18,6 @@ export default function TermsPage() {
       <PageHero
         badge="Legal"
         title="Terms of Service"
-        subtitle={`Last updated: ${new Date().toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' })}`}
       />
       <section className="py-16 bg-white">
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">

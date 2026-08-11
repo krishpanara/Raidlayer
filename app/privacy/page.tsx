@@ -18,10 +18,9 @@ export default function PrivacyPage() {
       <PageHero
         badge="Legal"
         title="Privacy Policy"
-        subtitle={`Last updated: ${new Date().toLocaleDateString('en-IN', { year: 'numeric', month: 'long', day: 'numeric' })}`}
       />
       <section className="py-16 bg-white">
-        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 prose prose-slate max-w-none">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-8 text-slate-600 leading-relaxed">
             <div>
               <h2 className="text-xl font-bold text-slate-900 mb-3">1. Introduction</h2>
