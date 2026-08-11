@@ -10,7 +10,6 @@ export const metadata: Metadata = buildMetadata({
   path: '/terms',
 })
 
-
 export default function TermsPage() {
   return (
     <>
